@@ -10,3 +10,36 @@ Specifically, it uses a fine-tuned **BGE (BAAI General Embedding) Model** to enc
 
 ---
 
+## 🏗️ Project Structure
+
+Once the repository is cloned and the large files are extracted, your directory should look like this:
+
+```text
+BGE_LGBM_bestPricePredictor/
+├── data/
+│   ├── train_csv.csv
+│   └── test_csv.csv
+├── models/
+│   └── fine_tuned_bge_log_price_model_3_epochs/
+├── embeddings/
+│   ├── embeddings_finetuned_train_3_epochs.npy
+│   └── embeddings_finetuned_test_3_epochs.npy
+├── notebooks/
+│   └── Last working.ipynb
+├── output/
+│   └── submission.csv
+└── requirements.txt
+```
+
+---
+
+## 🛠️ Technology Stack & Dependencies
+
+- **Data Processing**: `pandas`, `numpy`
+- **Visualization**: `matplotlib`, `seaborn`, `wordcloud`
+- **Text Embeddings (NLP)**: `sentence-transformers`, `torch`
+- **Machine Learning**: `scikit-learn`, `lightgbm`
+
+> Recommended: use a virtual environment (`venv` or `conda`) to manage dependencies.
+
+---
